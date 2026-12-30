@@ -19,7 +19,7 @@
 #if !defined(NextionDriver_H)
 #define NextionDriver_H
 
-#define NextionDriver_VERSION "1.26"
+#define NextionDriver_VERSION "1.27"
 
 #define TRUE	1
 #define FALSE	0
@@ -35,7 +35,7 @@
 #define USERSFILE			"users.csv"
 #define USERSFILESRC			"https://www.radioid.net/static/user.csv"
 #define MAXGROUPS	2500
-#define MAXUSERS	300000
+#define MAXUSERS	400000
 
 #define MODEM_DISPLAY 0
 #define MMDVM_DISPLAY 1
